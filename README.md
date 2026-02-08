@@ -8,9 +8,7 @@ The repository serves as a **portfolio project** demonstrating front-end fundame
 
 ## Live Preview
 
-_Add your deployed URL here (e.g. Vercel / Netlify):_
-
-https://your-app-url.vercel.app/
+https://investment-calculator-react-gold.vercel.app/
 
 ---
 
